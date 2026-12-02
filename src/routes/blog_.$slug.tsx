@@ -24,6 +24,7 @@ import { blogDates, formatDate } from "@/components/site/quick-answers";
 import { absUrl } from "@/lib/abs-url";
 
 const blogMetaTitles: Record<string, string> = {
+  "bathroom-leakage-repair-without-removing-tiles": "Bathroom Leakage Repair Without Removing Tiles | Vchemics",
   "rebar-chemicals-for-concrete": "Rebar Chemicals for Concrete: Types & Uses | Vchemics",
   "epoxy-flooring-for-factories": "Epoxy Flooring for Factories: Cost, Types & Why It Peels",
   "sump-leakage-repair-after-rain": "Sump Leakage Repair After Rain: Causes & Fixes | Vchemics",
@@ -41,6 +42,8 @@ const blogMetaTitles: Record<string, string> = {
 };
 
 const blogMetaDescriptions: Record<string, string> = {
+  "bathroom-leakage-repair-without-removing-tiles":
+    "Is bathroom leakage repair without removing tiles possible? Often, yes. See the 5 leak points, a simple home test and when the tiles must come off.",
   "rebar-chemicals-for-concrete":
     "Rebar chemicals for concrete do 3 different jobs: anchoring new bars, stopping rust and rebuilding damaged cover. Here's how to pick the right one.",
   "epoxy-flooring-for-factories":

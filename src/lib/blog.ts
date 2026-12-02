@@ -56,6 +56,151 @@ export const blogPostMarkdownData: Record<
     relatedProducts: { name: string; link: string }[];
   }
 > = {
+  "bathroom-leakage-repair-without-removing-tiles": {
+    takeaways: [
+      "Bathroom leakage repair without removing tiles works when water gets in at the grout, the floor trap, a pipe gap or the wall corner.",
+      "If the waterproofing under the sunken slab has failed, the tiles have to come off for a repair that lasts.",
+      "Do a 24-hour dry-day test and a water meter check first, so you don't pay for waterproofing when a pipe is leaking.",
+      "After any full redo, hold water on the floor for 24 to 48 hours and check the ceiling below before re-tiling.",
+    ],
+    relatedProducts: [
+      { name: "Our Services", link: "/services" },
+      { name: "Waterproofing Chemicals", link: "/products/waterproofing-chemicals" },
+      { name: "PU Injection Grouting", link: "/products/pu-injection-grouting" },
+      { name: "Non-Shrink Grout", link: "/products/non-shrink-grout" },
+    ],
+    content: `
+It usually starts with a knock on the door. The neighbour downstairs points at a brown patch spreading across their bathroom ceiling. Or it's your own ceiling, right under the bathroom upstairs, with paint bubbling and a faint smell of damp.
+
+And the first thing everyone worries about is the same: "Will they have to break all the tiles?"
+
+Here's the honest short answer. **Bathroom leakage repair without removing tiles is often possible.** It works when the water gets in at the grout, the floor trap, a pipe gap or the wall corner. It doesn't work when the waterproofing layer under the floor has failed. Then the tiles have to come off, and anyone who promises otherwise is selling you a patch that won't last.
+
+So let's work out which one you've got, before anybody picks up a hammer.
+
+## The short answer
+
+| Where the water gets in | What you notice | Fix without removing tiles? |
+|---|---|---|
+| Cracked or missing tile grout | Dark, damp joints; patch below grows after every bath | Usually yes: rake out and re-grout with epoxy grout |
+| Gap around the floor trap | Damp ring right under the drain in the room below | Usually yes: seal the trap collar |
+| Unsealed pipe through the slab | Wet patch around a pipe in the ceiling below | Usually yes: seal the gap round the pipe |
+| Wall-floor corner | Damp along the bottom of the bathroom wall | Usually yes: clean and seal the corner joint |
+| Failed sunken slab waterproofing | Ceiling stays wet for days, tiles sound hollow | Usually no: tiles come off and the floor is waterproofed again |
+
+## First, is it the waterproofing or a pipe?
+
+Before anyone talks about chemicals, rule out plumbing. A burst concealed pipe can't be fixed with any waterproofing product.
+
+Try this simple dry-day test:
+
+1. **Stop using the bathroom for a full day.** No bath, no washing, no mopping.
+2. **Mark the edge of the patch** on the ceiling below with a pencil.
+3. **Check the water meter** with every tap in the house closed. If it still moves, a supply pipe is leaking somewhere.
+4. **Look again after 24 hours.** If the patch still grows while nobody has used the bathroom, suspect a concealed pipe and call a plumber first. If it dries or stays the same, and only grows after bathing, the water is coming through the floor or walls. That's a waterproofing job.
+
+One more thing: water travels. It runs along the slab and along pipes, so the patch below can show up a metre or two away from the real leak point. Don't judge the source by the stain alone.
+
+## The 5 places bathroom leaks usually start
+
+
+### 1. The wall-floor corner
+
+The wall and floor move slightly differently, so the joint between them opens up. Shower water runs down the wall tiles and straight into that line.
+
+### 2. Cracked tile grout
+
+This is the most common cause. Ordinary cement grout is porous to begin with, and after a few years of soap, hot water and scrubbing it cracks and washes out. Every bath then pushes water through the joints into the layer below.
+
+### 3. The floor trap collar
+
+The floor trap (the nahani trap) sits in a hole through the floor. If the joint around its body was never sealed properly, all the water heading for the drain gets a shortcut into the slab instead.
+
+### 4. Pipes through the slab
+
+Each pipe that passes through the floor leaves a gap around it. Plumbers fix the pipe; sealing that gap is a waterproofing job, and it's often skipped.
+
+### 5. The sunken slab waterproofing
+
+Many Indian bathrooms have a sunken slab: a recessed floor filled with brick pieces and sand to hide the pipes, with a waterproofing coat at the bottom. When that coat fails, water collects in the filling like a hidden tank and leaks out slowly for days. This is the one that usually means taking the tiles up.
+
+## Repairs that work without removing tiles
+
+If the dry-day test points to points 1 to 4, a no-breaking repair is usually the right call. A proper job looks like this:
+
+- **Epoxy re-grouting.** The old cement grout is raked out of the joints, the gaps are cleaned and dried, and they're filled with epoxy grout. Epoxy grout doesn't soak up water the way cement grout does, and it handles soap and cleaning chemicals far better.
+- **Sealing the floor trap.** The joint around the trap body is opened, cleaned and filled with a suitable sealant or polymer repair mortar, then grouted again.
+- **Sealing pipe gaps.** The gap around each pipe is packed solid with a [non-shrink grout](/products/non-shrink-grout) or polymer mortar. If you can't get into the bathroom above, this is often done from the ceiling side below.
+- **Injection for an active drip.** Where water is still dripping through a crack, [PU injection grouting](/products/pu-injection-grouting) can seal the path without opening the floor. Our post on [sealing active leaks with PU injection](/blog/pu-injection-active-leak-sealing) shows how that works.
+- **Corner sealing.** The wall-floor joint is cleaned out and sealed with a flexible sealant, so it can move without cracking again.
+
+What about the clear "leak-proof" liquids sold for brushing over tiles? They can slow down seepage through porous grout for a while. But they can't fix a cracked trap collar or a failed slab, so treat them as a short-term help, not the repair.
+
+## When the tiles have to come off
+
+Be ready for this if:
+
+- The ceiling below stays wet for days after a single bath.
+- Tapping the floor tiles gives a hollow, drummy sound over a wide area.
+- The bathroom has been "repaired" before and the leak keeps coming back.
+- Water seeps out of the wall at skirting level in the next room.
+
+That usually means the sunken slab waterproofing has failed. Doing it properly means removing the tiles and the wet filling, letting the slab dry, repairing cracks, rounding off the corners, sealing every pipe and the trap, and applying a fresh waterproofing coat that runs up the walls. Then comes the step people skip: a ponding test. Flood the waterproofed floor, leave the water standing for a day or two, and only re-tile once the ceiling underneath has stayed completely dry. We cover the products used for this in our [waterproofing chemicals guide](/blog/waterproofing-chemicals-guide), and you'll find them in our [waterproofing chemicals range](/products/waterproofing-chemicals).
+
+It costs more upfront. But it's cheaper than breaking the same floor twice.
+
+## What a good bathroom repair visit looks like
+
+Whoever you call, a proper inspection should include:
+
+1. A look at the ceiling below and the bathroom above, together.
+2. Questions about when the patch grows, and a dry-day or meter check if that isn't clear yet.
+3. Tapping the tiles and checking the grout, the floor trap, the pipes and the corners one by one.
+4. A clear answer: which leak point, which repair, and whether tiles need to come off.
+
+That's exactly how our team works. We're Vchemics India Solutions, based in Erode, and alongside supplying waterproofing products we carry out bathroom leakage repairs, terrace and sump waterproofing and other [waterproofing and repair services](/services) across Tamil Nadu. Because we work with the products every day, we'll tell you plainly whether your bathroom needs re-grouting or a full redo.
+
+If the patch is below a terrace rather than a bathroom, our [terrace leakage checklist](/blog/terrace-leakage-monsoon-checks) will help you tell the two apart.
+
+## Mistakes that bring the leak back
+
+- Filling cracked cement grout with more cement grout.
+- Painting the ceiling below before the leak is actually fixed.
+- Sealing the tiles but ignoring the floor trap collar.
+- Re-tiling a bathroom without a ponding test.
+- Assuming it's waterproofing when it's really a concealed pipe.
+
+## Get your bathroom checked
+
+Start with your phone camera. Photograph the damp patch below, the bathroom floor directly above it with the drain in view, and any pipes close by. WhatsApp the pictures to **+91 99423 54602** or reach us through the [contact page](/contact), and mention where you're located. Our team will look them over and say whether your bathroom can be repaired without breaking a single tile.
+
+## Frequently asked questions
+
+### Can bathroom leakage be repaired without removing tiles?
+
+Often, yes. If water gets in through cracked grout, the floor trap, a pipe gap or the wall corner, those points can be sealed without breaking tiles. If the waterproofing under the sunken slab has failed, the tiles usually have to come off for a repair that lasts.
+
+### How do I know if my bathroom is leaking to the floor below?
+
+Stop using the bathroom for 24 hours and mark the edge of the damp patch below with a pencil. If the patch grows only after bathing, water is coming through the floor. If it grows with no use at all, or the water meter moves with every tap shut, suspect a pipe.
+
+### Which chemical is used for bathroom tile leakage?
+
+It depends on where the water gets in. Epoxy grout seals tile joints, non-shrink grout or polymer mortar fills pipe gaps, and PU injection grout stops an active drip through a crack. A failed sunken slab needs a fresh waterproofing coating after the tiles come off.
+
+### Does epoxy grout stop bathroom leakage?
+
+It stops leaks that come through the tile joints, because epoxy grout doesn't soak up water like cement grout. But it can't fix a leaking trap collar, an unsealed pipe or failed waterproofing under the floor, so find the real leak point before paying for re-grouting.
+
+### Can a leak from the bathroom upstairs be fixed from my side?
+
+Partly. Pipe gaps and active drips through cracks can often be sealed from the ceiling below, using non-shrink grout or PU injection. But if the bathroom above has cracked grout or failed waterproofing, the lasting fix has to happen in that bathroom, so involve the owner.
+
+### How much does bathroom leakage repair cost?
+
+It depends on what's leaking. Re-grouting or sealing a trap or pipe costs far less than removing tiles and waterproofing the sunken slab again. Bathroom size, access and tile type also matter, so get the leak point identified first and compare quotes for the same repair.
+`,
+  },
   "rebar-chemicals-for-concrete": {
     takeaways: [
       "\"Rebar chemical\" covers three jobs: anchoring new bars into old concrete, protecting rusted bars, and rebuilding the concrete cover. Say which one you need.",
@@ -659,7 +804,7 @@ Also check the overhead tank itself. An overflowing tank or a leaking float valv
 
 Maybe it's just me, but a surprising number of "terrace leaks" turn out to be something else. Before you spend on the roof, rule out:
 
-- A bathroom or kitchen on the floor above (in a duplex or rented upper floor)
+- A bathroom or kitchen on the floor above (in a duplex or rented upper floor). Our [bathroom leakage guide](/blog/bathroom-leakage-repair-without-removing-tiles) shows how to tell the two apart.
 - An AC drain pipe dripping onto the slab
 - Rain driving into the outer wall from the side, especially on the west face
 
@@ -1613,7 +1758,7 @@ Waterproofing chemicals are suitable across residential, commercial, and industr
 
 - **Underground Zones:** Basements and RCC retaining walls exposed to groundwater pressure.
 - **Exposed Surfaces:** Terraces, flat roofs, and open balconies subject to rain.
-- **Wet Areas:** Bathrooms, utility zones, and dedicated water storage tanks.
+- **Wet Areas:** Bathrooms, utility zones, and dedicated water storage tanks. For leaks under tiled floors, see [bathroom leakage repair without removing tiles](/blog/bathroom-leakage-repair-without-removing-tiles).
 - **Structural Walls:** Cement plaster, exterior masonry, and construction cold joints.
 
 Always evaluate the surface condition and water pressure level before choosing a product.

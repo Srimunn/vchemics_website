@@ -1206,6 +1206,21 @@ export const blogTopics = [
 
 export const allBlogPosts: BlogPostItem[] = [
   {
+    id: "bathroom-leakage-repair-without-removing-tiles",
+    slug: "bathroom-leakage-repair-without-removing-tiles",
+    title: "Bathroom Leakage Repair Without Removing Tiles: When It Works",
+    category: "Waterproofing Guides",
+    date: "November 2026",
+    readTime: "8 min read",
+    author: "Waterproofing Field Engineers",
+    reviewedBy: "Vchemics Technical Team",
+    excerpt:
+      "A damp patch under the bathroom doesn't always mean breaking tiles. See the 5 places bathroom leaks start, a simple 24-hour test, and when the tiles really have to come off.",
+    tags: ["Bathroom Leakage", "Bathroom Waterproofing", "Waterproofing Chemicals", "PU Injection Grouting", "Non-Shrink Grout", "Tamil Nadu"],
+    image: "/blog-bathroom-leak-points.webp",
+    alt: "Diagram of a bathroom floor showing five leak points: wall-floor corner, cracked tile grout, floor trap collar, pipe through the slab and failed sunken slab waterproofing",
+  },
+  {
     id: "rebar-chemicals-for-concrete",
     slug: "rebar-chemicals-for-concrete",
     title: "Rebar Chemicals for Concrete: Which One Does Your Job Need?",
