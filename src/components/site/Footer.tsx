@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { Facebook, Instagram, Mail, MapPin, Phone, Twitter, Youtube } from "lucide-react";
+import { Facebook, Instagram, Mail, MapPin, Phone, Twitter } from "lucide-react";
 import { allProducts, allSolutions, allLocations } from "./data";
 import { trackCallClick, trackEmailClick } from "@/lib/analytics";
 import logo272 from "@/assets/logo-272.webp";
@@ -42,7 +42,7 @@ export function Footer() {
             <p className="text-sm leading-relaxed text-[#b0c7df] max-w-sm text-left">
               Specialist manufacturers of high-performance concrete admixtures, non-shrink precision
               grouts, crystalline waterproofing, and structural repair formulations engineered in
-              Chennai for lasting durability.
+              Erode for lasting durability.
             </p>
 
             {/* Social Icons */}
@@ -63,7 +63,6 @@ export function Footer() {
                   label: "Instagram",
                   href: "https://www.instagram.com/vchemics_india/",
                 },
-                { Icon: Youtube, label: "YouTube", href: "https://youtube.com" },
               ].map(({ Icon, label, href }) => (
                 <a
                   key={label}
@@ -141,14 +140,14 @@ export function Footer() {
               </li>
               <li className="pt-1">
                 <a
-                  href="https://maps.google.com/?q=302/B9+Indian+Nagar+3rd+Street+46+Pudhur+Modakurichi+Erode+638002"
+                  href="https://maps.google.com/?q=302/B9+Indian+Nagar+3rd+Street+46+Pudur+Chettipalayam+Modakurichi+Erode+638002"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-start gap-2.5 transition-colors hover:text-white group"
                 >
                   <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand-green" />
                   <span className="leading-relaxed">
-                    302/B9, Indian Nagar, 3rd Street, 46 Pudhur, Modakurichi, Erode - 638002
+                    302/B9, Indian Nagar, 3rd Street, 46 Pudur, Chettipalayam, Modakurichi, Erode - 638002
                   </span>
                 </a>
               </li>

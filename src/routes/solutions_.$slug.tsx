@@ -26,8 +26,24 @@ import { cn } from "@/lib/utils";
 import { solutionAnswers, formatDate } from "@/components/site/quick-answers";
 import { absUrl } from "@/lib/abs-url";
 
-// Related product and guide links shown under "Which products are used?" (pages with few impressions only, for now).
+// Related product and guide links shown under "Which products are used?".
 const solutionRelatedLinks: Record<string, { label: string; to: string }[]> = {
+  "basement-waterproofing": [
+    { label: "Waterproofing chemicals", to: "/products/waterproofing-chemicals" },
+    { label: "PU injection grouting for active leaks", to: "/products/pu-injection-grouting" },
+    { label: "Crystalline vs membrane waterproofing", to: "/blog/crystalline-vs-membrane-waterproofing" },
+    { label: "Sump leakage repair after rain", to: "/blog/sump-leakage-repair-after-rain" },
+  ],
+  "terrace-waterproofing": [
+    { label: "Waterproofing chemicals", to: "/products/waterproofing-chemicals" },
+    { label: "Protective coatings", to: "/products/protective-coatings" },
+    { label: "7 checks for terrace leakage", to: "/blog/terrace-leakage-monsoon-checks" },
+    { label: "Sump leakage repair after rain", to: "/blog/sump-leakage-repair-after-rain" },
+  ],
+  painting: [
+    { label: "Protective coatings", to: "/products/protective-coatings" },
+    { label: "Types of protective coatings", to: "/blog/protective-coatings-for-buildings" },
+  ],
   "concrete-repair": [
     { label: "Concrete repair mortars", to: "/products/concrete-repair" },
     { label: "Micro concrete for deep repairs", to: "/products/micro-concrete" },
@@ -56,7 +72,7 @@ const solutionIcons: Record<string, LucideIcon> = {
 
 const solutionMetaDescriptions: Record<string, string> = {
   "basement-waterproofing":
-    "Professional-grade Basement  waterproofing chemicals, sealers & coatings. Prevent concrete leaks, moisture seepage. Chemical solutions for basements, foundations & structures.",
+    "Basement waterproofing in Tamil Nadu: crystalline chemicals, sealers and coatings that stop leaks and seepage in basements, lift pits and retaining walls.",
   "terrace-waterproofing":
     "Terrace leaking every monsoon? Terrace waterproofing chemicals and PU coatings that stretch over cracks. 72h pond tested. Get a quote.",
   "concrete-repair":
@@ -67,6 +83,28 @@ const solutionMetaDescriptions: Record<string, string> = {
     "Epoxy flooring in Erode and across Tamil Nadu for factories and warehouses, plus floor hardeners and PU toppings for forklifts. Get a quote.",
   painting:
     "Protective coatings and exterior painting for steel, tanks and buildings, matched to weather and chemical exposure. Supplied and applied.",
+};
+
+// A section only one solution page has. Terrace: searchers for "terrace waterproofing chemicals"
+// mostly get chemical guides and product lists, so the page answers which chemical to use.
+const solutionExtra: Record<
+  string,
+  { heading: string; intro: string; columns: string[]; rows: string[][]; note: string }
+> = {
+  "terrace-waterproofing": {
+    heading: "Terrace waterproofing chemicals: which one to use",
+    intro:
+      "Most terrace leaks are stopped by one of a few chemical systems. Pick by what will sit on top of the slab and how much the slab moves in the sun, not by brand.",
+    columns: ["Chemical", "What it does", "Best for", "Watch out for"],
+    rows: [
+      ["PU liquid membrane with a UV-stable top coat", "Forms a seamless, very flexible film that stretches over hairline cracks", "Open terraces with strong heat movement and many pipes or corners", "Needs a dry, well-prepared slab and a skilled applicator"],
+      ["Elastomeric acrylic coating", "A flexible, UV-resistant coat rolled over the slab", "Exposed terraces on a budget; easy to recoat", "Needs recoating sooner than PU"],
+      ["Polymer cementitious coating", "A brushable cement and polymer coat that bonds to concrete", "Terraces that will be tiled or screeded", "Not meant to stay exposed to direct sun"],
+      ["Crystalline or integral waterproofing compound", "Works inside the concrete, added to a new slab or screed", "New slabs, as a backup layer", "Can't bridge moving cracks, so not enough alone on an exposed terrace"],
+      ["PU sealant", "Fills moving cracks and joints before the coating goes on", "Parapet corners, joints and pipe openings", "Must be applied to clean, dry joints"],
+    ],
+    note: "Whichever coating you choose, repair cracks, correct the slope and round off the parapet corner first, and apply it in dry weather.",
+  },
 };
 
 // Page H1 where it should differ from the solution name used in menus and cards.
@@ -101,7 +139,7 @@ export const Route = createFileRoute("/solutions_/$slug")({
     const description =
       solutionMetaDescriptions[solution.id] ||
       solutionMetaDescriptions[solution.slug] ||
-      `${solution.subtitle} Engineered structural application protocols by Vchemics Chennai.`;
+      `${solution.subtitle} Application by Vchemics, Erode, Tamil Nadu.`;
     const url = `https://www.vchemicsindia.com/solutions/${solution.id}`;
     const ogImage = absUrl(solution.image);
 
@@ -442,6 +480,42 @@ function SolutionDetailPage() {
             </div>
           </div>
 
+          {solutionExtra[solution.id] && (
+            <div className="rounded-2xl sm:rounded-3xl border border-border/80 bg-card p-6 sm:p-8 space-y-4">
+              <h2 className="font-display text-2xl font-bold text-foreground">
+                {solutionExtra[solution.id]?.heading}
+              </h2>
+              <p className="text-sm sm:text-base leading-relaxed text-foreground/90">
+                {solutionExtra[solution.id]?.intro}
+              </p>
+              <div className="overflow-x-auto rounded-xl border border-border/80">
+                <table className="w-full text-left text-xs sm:text-sm">
+                  <thead className="bg-muted/60">
+                    <tr>
+                      {solutionExtra[solution.id]?.columns.map((c) => (
+                        <th key={c} className="px-4 py-3 font-bold text-foreground">
+                          {c}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {solutionExtra[solution.id]?.rows.map((r) => (
+                      <tr key={r[0]} className="border-t border-border/60">
+                        {r.map((cell, i) => (
+                          <td key={i} className={cn("px-4 py-3 align-top", i === 0 ? "font-semibold text-foreground" : "text-muted-foreground")}>
+                            {cell}
+                          </td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="text-xs sm:text-sm text-muted-foreground">{solutionExtra[solution.id]?.note}</p>
+            </div>
+          )}
+
           {/* 4-Stage Execution Methodology */}
           <div className="rounded-2xl sm:rounded-3xl border border-border/80 bg-card p-6 sm:p-8 space-y-6">
             <div>
@@ -705,7 +779,7 @@ function SolutionDetailPage() {
                   Schedule an On-Site Diagnostic Assessment
                 </h3>
                 <p className="text-xs sm:text-sm sm:text-base text-white/80 leading-relaxed font-sans">
-                  Our chemical application specialists visit your project site in Chennai or Tamil
+                  Our chemical application specialists visit your project site anywhere in Tamil
                   Nadu to evaluate substrate conditions, inspect water ingress sources, and prepare
                   custom IS-compliant chemical specifications.
                 </p>

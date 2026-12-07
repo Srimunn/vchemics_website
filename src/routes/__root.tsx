@@ -58,7 +58,7 @@ function NotFoundComponent() {
         </h2>
         <p className="mt-3 text-sm text-muted-foreground leading-relaxed max-w-md mx-auto">
           The page, product specification, or solution you requested could not be located. Browse
-          our catalog or reach out to our Chennai technical team.
+          our catalog or reach out to our technical team.
         </p>
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
           <Link
@@ -292,7 +292,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         {
           name: "description",
           content:
-            "High-performance concrete admixtures, crystalline waterproofing, PU injection grouts, non-shrink grouts & micro concrete manufacturer across Chennai, Coimbatore, Erode & Krishnagiri. Same-day & 24-hour dispatch.",
+            "High-performance concrete admixtures, crystalline waterproofing, PU injection grouts, non-shrink grouts & micro concrete manufacturer in Erode, Tamil Nadu. Dispatch within 24 hours.",
         },
         { name: "author", content: "Vchemics India Solutions" },
         { name: "robots", content: notFound ? "noindex, follow" : "index, follow" },

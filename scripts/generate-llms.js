@@ -69,7 +69,7 @@ const company = [
   {
     title: "Branch Locations",
     url: `${BASE}/locations`,
-    desc: "Supply hubs in Chennai (Padi), Coimbatore, Erode (Modakurichi) and Krishnagiri.",
+    desc: "Head office in Erode (Modakurichi), branches in Chennai (Padi) and Krishnagiri.",
   },
   {
     title: "Contact & Technical Consultation",
@@ -92,7 +92,7 @@ const list = (items) =>
   items.map((e) => `- [${e.title}](${e.url})${e.desc ? `: ${e.desc}` : ""}`).join("\n");
 
 const output = `# Vchemics India Solutions
-> Manufacturer and supplier of construction chemicals, precision grouts, crystalline waterproofing systems and structural repair products across Tamil Nadu, with hubs in Chennai, Coimbatore, Erode and Krishnagiri.
+> Manufacturer and supplier of construction chemicals, precision grouts, crystalline waterproofing systems and structural repair products across Tamil Nadu, with its head office in Erode and branches in Chennai and Krishnagiri.
 
 Vchemics India Solutions brings 15+ years of experience supplying IS, ASTM and EN standard construction chemical formulations, with technical site support for infrastructure, commercial and residential projects throughout South India.
 

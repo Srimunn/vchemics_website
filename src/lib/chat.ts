@@ -66,9 +66,10 @@ export type ChatResult = { answer: string; degraded?: boolean };
 // Compact, factual company knowledge the model answers from. Keep in sync with the
 // site content (src/components/site/data.ts and the route pages).
 const KNOWLEDGE = `
-COMPANY: Vchemics India Solutions ("Vchemics") — a Chennai-based manufacturer and
-supplier of high-performance construction chemicals, serving Chennai, Coimbatore,
-Erode, Krishnagiri and across Tamil Nadu / South India. Same-day & 24-hour dispatch.
+COMPANY: Vchemics India Solutions ("Vchemics") — an Erode-based manufacturer and
+supplier of high-performance construction chemicals (head office in Erode, branches in
+Chennai and Krishnagiri), serving Coimbatore and all of Tamil Nadu / South India.
+Orders are dispatched within 24 hours. Enquiries get a reply within 2 hours.
 
 CONTACT:
 - Phone / WhatsApp: +91 99423 54602

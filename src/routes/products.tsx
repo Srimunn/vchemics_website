@@ -208,7 +208,7 @@ function ProductsPage() {
               Vchemics Core Chemical Families
             </h2>
             <p className="mt-1 text-xs sm:text-sm text-muted-foreground">
-              Formulated in Chennai to stringent IS and ASTM specifications for heavy-duty civil
+              Formulated in Erode to stringent IS and ASTM specifications for heavy-duty civil
               performance.
             </p>
           </div>

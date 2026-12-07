@@ -19,7 +19,7 @@ export function ContactSection() {
               <SectionHeading
                 eyebrow="Contact"
                 title="Get In Touch"
-                intro="Tell us about your site, your mix, or your problem — our technical team responds within one working day."
+                intro="Tell us about your site, your mix, or your problem — our technical team replies within 2 hours."
               />
             </Reveal>
 
@@ -29,8 +29,8 @@ export function ContactSection() {
                   {
                     Icon: MapPin,
                     label: "Address",
-                    value: "Omsakthi Street, Kumaran Nagar Extn-I, Padi, Chennai - 600050",
-                    href: "https://maps.google.com/?q=Omsakthi+Street,+Kumaran+Nagar+Extn-I,+Padi,+Chennai+-+600050",
+                    value: "302/B9, Indian Nagar, 3rd Street, 46 Pudur, Chettipalayam, Modakurichi, Erode - 638002",
+                    href: "https://maps.google.com/?q=302/B9+Indian+Nagar+3rd+Street+46+Pudur+Chettipalayam+Modakurichi+Erode+638002",
                     target: "_blank",
                   },
                   {
@@ -90,7 +90,7 @@ export function ContactSection() {
               <EnquiryForm
                 mode="compact"
                 title="Send an Enquiry"
-                subtitle="Reach our Chennai engineering & formulation team directly."
+                subtitle="Reach our Erode engineering & formulation team directly."
               />
             </Reveal>
           </div>

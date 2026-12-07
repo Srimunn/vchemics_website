@@ -22,7 +22,7 @@ import { trackWhatsAppClick, trackCallClick, trackEmailClick } from "@/lib/analy
 
 const title = "Contact Vchemics | Construction Chemical Dealers, Tamil Nadu";
 const description =
-  "Need construction chemical dealers in Tamil Nadu? Ask Vchemics for quotes, data sheets and trial batches in Erode, Chennai or Coimbatore.";
+  "Need construction chemical dealers in Tamil Nadu? Ask Vchemics for quotes, data sheets and trial batches in Erode, Chennai or Krishnagiri.";
 
 const contactPageSchema = {
   "@context": "https://schema.org",
@@ -148,24 +148,24 @@ function ContactPage() {
                   {[
                     {
                       Icon: MapPin,
-                      label: "Plant & Works Facility",
-                      value: "Omsakthi Street, Kumaran Nagar Extn-I, Padi, Chennai - 600050",
-                      href: "https://maps.google.com/?q=Omsakthi+Street,+Kumaran+Nagar+Extn-I,+Padi,+Chennai+-+600050",
+                      label: "Head Office & Works",
+                      value: "302/B9, Indian Nagar, 3rd Street, 46 Pudur, Chettipalayam, Modakurichi, Erode - 638002",
+                      href: "https://maps.google.com/?q=302/B9+Indian+Nagar+3rd+Street+46+Pudur+Chettipalayam+Modakurichi+Erode+638002",
                       target: "_blank",
                     },
                     {
                       Icon: Mail,
                       label: "Official Support Email",
                       value: "vchemics1989@gmail.com",
-                      sub: "Guaranteed Response within 2 Hours",
+                      sub: "We reply within 2 hours",
                       href: "https://mail.google.com/mail/?view=cm&fs=1&to=vchemics1989@gmail.com",
                       target: "_blank",
                     },
                     {
                       Icon: Truck,
                       label: "Tamil Nadu Regional Dispatch",
-                      value: "Chennai, Coimbatore, Erode, Krishnagiri",
-                      sub: "Same-Day / 24h Direct Site Delivery",
+                      value: "Erode, Chennai, Krishnagiri & Coimbatore",
+                      sub: "Dispatch within 24 hours",
                       href: "/locations",
                     },
                   ].map(({ Icon, label, value, sub, href, target }) => (

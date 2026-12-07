@@ -552,7 +552,7 @@ function Home() {
                 highlights: [
                   "Hydro-Active PU Resins",
                   "Mechanical Packers Stocked",
-                  "Same-Day Dispatch",
+                  "24-Hour Dispatch",
                 ],
                 icon: Droplets,
                 theme: "green" as const,
@@ -1006,7 +1006,8 @@ function Home() {
                     Advanced Protection
                   </p>
                   <h2 className="mt-2 font-display text-2xl sm:text-3xl font-bold text-foreground">
-                    Waterproofing Solutions for High Water Table &<br className="hidden sm:block" />
+                    Waterproofing Solutions for High Water Table &{" "}
+                    <br className="hidden sm:block" />
                     Monsoon Challenges
                   </h2>
                   <p className="mt-4 text-base sm:text-lg leading-relaxed text-muted-foreground font-sans">

@@ -66,9 +66,9 @@ function mapProductToCatalogueCategory(p: ProductItem): CatalogueCategory {
 
 const productMetaDescriptions: Record<string, string> = {
   "concrete-admixtures":
-    "High-performance concrete admixtures & chemical additives. Enhance durability, workability, strength. IS/ASTM certified products. Direct supplier to manufacturers.",
+    "Concrete admixtures for RMC plants and site concrete: PCE superplasticisers, retarders and water reducers to IS 9103, dispatched across Tamil Nadu.",
   "waterproofing-chemicals":
-    "Integral crystalline powders and elastomeric barrier chemicals preventing deep hydrostatic water ingress in basement foundations, rafts, sumps, and wet areas.",
+    "Waterproofing chemicals for basements, sumps, tanks and terraces: crystalline, integral and elastomeric systems, made and stocked in Tamil Nadu.",
   "pu-injection-grouting":
     "Hydro-active polyurethane resins expanding 30x in 30 seconds to arrest high-pressure gushing water leaks in basement walls, dams, tunnels, and cold joints.",
   "non-shrink-grout":
@@ -91,13 +91,106 @@ const productH1: Record<string, string> = {
 
 const productMetaTitles: Record<string, string> = {
   "concrete-admixtures": "Concrete Admixture Suppliers in Tamil Nadu | Vchemics",
-  "waterproofing-chemicals": "Waterproofing Chemical Dealers Across Tamil Nadu | Vchemics",
+  "waterproofing-chemicals": "Waterproofing Chemicals Manufacturer, Tamil Nadu | Vchemics",
   "pu-injection-grouting": "PU Injection Grouting for Leakage & Cracks | Vchemics",
   "non-shrink-grout": "Non-Shrink Grout for Machine Base Plates | Vchemics",
   "epoxy-grouting": "Epoxy Grout for Anchor Bolts & Machine Bases | Vchemics",
   "protective-coatings": "Protective Coatings for Concrete & Steel | Vchemics",
   "concrete-repair": "Concrete Repair Chemicals & Mortars | Vchemics",
   "micro-concrete": "Micro Concrete for Column & Slab Repair | Vchemics",
+};
+
+// Catalogue cards shown on each product page. Each page gets only the items used with that product,
+// so pages no longer repeat each other's cards (duplicate text kept two pages out of Google's index).
+const relatedCatalogueIds: Record<string, string[]> = {
+  "waterproofing-chemicals": [
+    "conplast-crystalline",
+    "brushbond-roofguard-white",
+    "brushbond-roofguard-terracota",
+    "nitocote-cm210-white",
+    "super-cast-sw20",
+  ],
+  "pu-injection-grouting": ["rendroc-plug"],
+  "non-shrink-grout": ["conbextra-gp2", "cebex-100", "cebex-112"],
+  "epoxy-grouting": ["lokfix-s", "nitobond-ep"],
+  "protective-coatings": ["nitocote-cm210-white", "nitoflor-hardtop-standard"],
+  "concrete-repair": [
+    "rendroc-sp40",
+    "rendroc-rg",
+    "rendroc-cs-white",
+    "rendroc-plug",
+    "nitobond-ep",
+    "nitobond-ar",
+    "nitobond-sbr",
+    "nitobond-sbr-latex",
+    "nitobond-pc40",
+    "brushbond-grey",
+    "brushbond-rfx-grey",
+    "nitozinc-primer",
+  ],
+  "micro-concrete": ["concure-wb-white", "moulding-oil"],
+};
+
+// Guide cards picked by hand where the automatic tag match gave two sister pages the same guides.
+const relatedGuideSlugs: Record<string, string[]> = {
+  "micro-concrete": ["column-jacketing-micro-concrete-standards"],
+  "concrete-repair": ["why-concrete-repairs-fail-tropical-climates", "rebar-chemicals-for-concrete"],
+};
+
+// Guides and pages that go deeper on each product (in-body links).
+const productReadMore: Record<string, { label: string; to: string }[]> = {
+  "concrete-admixtures": [
+    { label: "How to prevent cold joints in hot-weather concrete", to: "/blog/preventing-cold-joints-tropical-concrete" },
+    { label: "Rebar chemicals for concrete", to: "/blog/rebar-chemicals-for-concrete" },
+  ],
+  "waterproofing-chemicals": [
+    { label: "Types of waterproofing chemicals", to: "/blog/waterproofing-chemicals-guide" },
+    { label: "Terrace waterproofing", to: "/solutions/terrace-waterproofing" },
+    { label: "Sump leakage repair after rain", to: "/blog/sump-leakage-repair-after-rain" },
+    { label: "Crystalline vs membrane waterproofing", to: "/blog/crystalline-vs-membrane-waterproofing" },
+  ],
+  "pu-injection-grouting": [
+    { label: "PU injection grouting guide", to: "/blog/pu-injection-grouting" },
+    { label: "Sealing an active leak with PU injection", to: "/blog/pu-injection-active-leak-sealing" },
+  ],
+  "non-shrink-grout": [
+    { label: "Epoxy grout for heavy and chemical-exposed machines", to: "/products/epoxy-grouting" },
+    { label: "Precision grouting for heavy equipment", to: "/blog/precision-grouting-heavy-equipment-guide" },
+  ],
+  "epoxy-grouting": [
+    { label: "Cementitious non-shrink grout", to: "/products/non-shrink-grout" },
+    { label: "Precision grouting for heavy equipment", to: "/blog/precision-grouting-heavy-equipment-guide" },
+  ],
+  "protective-coatings": [
+    { label: "Types of protective coatings", to: "/blog/protective-coatings-for-buildings" },
+    { label: "Protective coatings and exterior painting", to: "/solutions/painting" },
+    { label: "Epoxy flooring for factories", to: "/blog/epoxy-flooring-for-factories" },
+  ],
+  "concrete-repair": [
+    { label: "Concrete crack repair", to: "/solutions/concrete-repair" },
+    { label: "Why concrete repairs fail in hot, humid weather", to: "/blog/why-concrete-repairs-fail-tropical-climates" },
+    { label: "Micro concrete for deep repairs", to: "/products/micro-concrete" },
+  ],
+  "micro-concrete": [
+    { label: "Column jacketing guide", to: "/blog/column-jacketing-micro-concrete-standards" },
+    { label: "Concrete repair mortars", to: "/products/concrete-repair" },
+  ],
+};
+
+// Extra text that only one product page has (keeps the page distinct from its sister product).
+const productExtra: Record<string, { heading: string; paragraphs: string[]; links: { label: string; to: string }[] }> = {
+  "epoxy-grouting": {
+    heading: "Epoxy or cementitious grout: when to choose epoxy",
+    paragraphs: [
+      "Choose epoxy grout when the machine base will see oil, chemicals or heavy vibration. Gearbox oil, hydraulic fluid and acid splash slowly soften a cement-based grout at the edges, while cured epoxy resists them. Stamping presses, crushers and reciprocating compressors also suit epoxy, because it bonds hard to both steel and concrete and copes with shock loads.",
+      "Epoxy also helps in a tight shutdown, because it gains strength faster than cement-based grout. The trade-offs are real, though. It costs more, it needs a completely dry foundation (below about 4% moisture), and its working time shrinks quickly on hot afternoons, so pours go best early in the day with the kits kept in the shade. Thick sections are also limited by the heat the resin gives off as it cures, so follow the pour depth on the data sheet.",
+      "For a steady pump, fan or motor base with no chemicals nearby, a cementitious non-shrink grout is usually enough and costs less.",
+    ],
+    links: [
+      { label: "Compare: non-shrink grout", to: "/products/non-shrink-grout" },
+      { label: "Precision grouting guide", to: "/blog/precision-grouting-heavy-equipment-guide" },
+    ],
+  },
 };
 
 const productSolutionsMap: Record<string, { id: string; title: string }> = {
@@ -150,7 +243,7 @@ export const Route = createFileRoute("/products_/$slug")({
     const description =
       productMetaDescriptions[product.id] ||
       productMetaDescriptions[product.slug] ||
-      `${product.title} manufactured by Vchemics Chennai. ${product.tagline}. Compliant with ${product.standard}.`;
+      `${product.title} made by Vchemics in Erode, Tamil Nadu. ${product.tagline}. Compliant with ${product.standard}.`;
     const url = `https://www.vchemicsindia.com/products/${product.id}`;
     const ogImage = absUrl(product.image);
 
@@ -308,11 +401,19 @@ function ProductDetailPage() {
   const faqs = product.faqs ?? ext.faqs;
   const ProductIcon = productIcons[product.id] || FlaskConical;
   const catalogueCategory = mapProductToCatalogueCategory(product);
-  const relatedFormulations = catalogueProducts.filter((p) => p.category === catalogueCategory);
+  const pickedIds = relatedCatalogueIds[product.id];
+  const relatedFormulations = pickedIds
+    ? pickedIds
+        .map((id) => catalogueProducts.find((p) => p.id === id))
+        .filter((p): p is CatalogueProduct => Boolean(p))
+    : catalogueProducts.filter((p) => p.category === catalogueCategory);
   const CategoryIcon = getCategoryIcon(catalogueCategory);
 
   // Filter genuinely related blog posts based on tags/category overlap
-  const relatedArticles = allBlogPosts
+  const guideSlugs = relatedGuideSlugs[product.id];
+  const relatedArticles = guideSlugs
+    ? allBlogPosts.filter((post) => guideSlugs.includes(post.slug))
+    : allBlogPosts
     .filter((post) => {
       const prodCat = product.category.toLowerCase();
       const prodTitle = product.title.toLowerCase();
@@ -471,7 +572,7 @@ function ProductDetailPage() {
                     <span className="font-mono text-xs font-bold text-brand-green uppercase tracking-wider bg-black/60 backdrop-blur-md px-2.5 py-1 rounded-lg border border-white/20">
                       IS & ASTM Verified
                     </span>
-                    <span className="font-mono text-xs text-white/80">Chennai Manufacturing</span>
+                    <span className="font-mono text-xs text-white/80">Manufactured in Erode</span>
                   </div>
                 </div>
               </div>
@@ -494,6 +595,29 @@ function ProductDetailPage() {
               </p>
               <p className="mt-3 font-mono text-xs text-muted-foreground">
                 Last updated: <time dateTime={quick.updated}>{formatDate(quick.updated)}</time>
+              </p>
+            </div>
+          )}
+
+          {productExtra[product.id] && (
+            <div className="rounded-2xl border border-border/80 bg-card p-5 sm:p-6 space-y-3">
+              <h2 className="font-display text-xl sm:text-2xl font-bold text-foreground">
+                {productExtra[product.id]?.heading}
+              </h2>
+              {productExtra[product.id]?.paragraphs.map((t) => (
+                <p key={t.slice(0, 24)} className="max-w-4xl text-sm sm:text-base leading-relaxed text-foreground/90">
+                  {t}
+                </p>
+              ))}
+              <p className="text-sm">
+                {productExtra[product.id]?.links.map((l, i) => (
+                  <span key={l.to}>
+                    {i > 0 && " · "}
+                    <a href={l.to} className="font-semibold text-brand-blue underline underline-offset-4 hover:text-brand-green">
+                      {l.label}
+                    </a>
+                  </span>
+                ))}
               </p>
             </div>
           )}
@@ -530,6 +654,22 @@ function ProductDetailPage() {
                         <ArrowRight className="h-3 w-3" />
                       </Link>
                     </div>
+                  </div>
+                )}
+                {(productReadMore[product.id] ?? []).length > 0 && (
+                  <div className="pt-2 border-t border-brand-blue/15 text-xs text-muted-foreground">
+                    <strong className="text-foreground font-semibold">Read more: </strong>
+                    {(productReadMore[product.id] ?? []).map((l, i) => (
+                      <span key={l.to}>
+                        {i > 0 && " · "}
+                        <a
+                          href={l.to}
+                          className="text-brand-blue font-semibold hover:text-brand-green underline underline-offset-2"
+                        >
+                          {l.label}
+                        </a>
+                      </span>
+                    ))}
                   </div>
                 )}
               </div>
@@ -664,8 +804,8 @@ function ProductDetailPage() {
                   Need Material for Your Project?
                 </h3>
                 <p className="text-xs text-muted-foreground">
-                  Same-day dispatch available in Chennai & across Tamil Nadu. Direct factory pricing
-                  for bulk orders.
+                  Dispatch within 24 hours from Erode, Chennai and Krishnagiri. Direct factory
+                  pricing for bulk orders.
                 </p>
                 <Link
                   to="/contact"
@@ -695,8 +835,13 @@ function ProductDetailPage() {
                     Related Formulations from Fosroc
                   </h2>
                   <p className="mt-1 text-xs sm:text-sm text-muted-foreground max-w-xl">
-                    Certified dealer-stock formulations available for same-day dispatch to
-                    complement your {product.title.toLowerCase()} requirements.
+                    Certified dealer-stock formulations, dispatched within 24 hours, to complement
+                    your {product.title.toLowerCase()} requirements. Equivalent formulations are also
+                    available across our stocked brands:{" "}
+                    <Link to="/contact" className="text-brand-blue font-semibold underline underline-offset-2">
+                      enquire for alternatives
+                    </Link>
+                    .
                   </p>
                 </div>
 
@@ -1013,22 +1158,10 @@ function RelatedCatalogueCard({
           </div>
         </div>
 
-        {/* Cross-brand enquiry line */}
-        <p className="text-muted-foreground text-[0.72rem] italic pt-1 border-t border-border/50">
-          Equivalent formulations also available across our stocked brands —{" "}
-          <Link
-            to="/contact"
-            className="text-brand-blue font-semibold underline underline-offset-2 hover:text-brand-green transition-colors"
-          >
-            enquire
-          </Link>{" "}
-          for alternatives.
-        </p>
       </div>
 
       {/* Card Action Footer */}
-      <div className="pt-4 mt-4 border-t border-border/60 flex items-center justify-between gap-3">
-        <span className="font-mono text-xs text-muted-foreground">SKU: {product.id}</span>
+      <div className="pt-4 mt-4 border-t border-border/60 flex items-center justify-end gap-3">
         <Link
           to="/contact"
           className="inline-flex items-center gap-1.5 rounded-lg border border-border/80 bg-background px-3 py-1.5 font-display text-xs font-bold uppercase tracking-wider text-foreground hover:bg-muted/50 hover:text-brand-blue transition-all"

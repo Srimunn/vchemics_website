@@ -34,7 +34,7 @@ const initialFields: FormFields = {
   email: "",
   productCategory: "Concrete Admixtures",
   quantity: "",
-  location: "Chennai",
+  location: "Erode",
   details: "",
   botcheck: false,
 };

@@ -30,13 +30,13 @@ const blogMetaTitles: Record<string, string> = {
   "sump-leakage-repair-after-rain": "Sump Leakage Repair After Rain: Causes & Fixes | Vchemics",
   "terrace-leakage-monsoon-checks": "Terrace Leakage in the Rain? 7 Checks & Fixes | Vchemics",
   "pu-injection-grouting": "PU Injection Grouting: Process, Uses & Types",
-  "protective-coatings-for-buildings": "Protective Coatings: Types, Benefits & Uses",
+  "protective-coatings-for-buildings": "Types of Protective Coatings: Uses, Benefits & How to Choose",
   "column-jacketing-micro-concrete-standards": "Column Jacketing & Section Enlargement | Vchemics",
   "crystalline-vs-membrane-waterproofing": "Crystalline vs Membrane Waterproofing | Vchemics",
   "machine-foundation-epoxy-grouting-standards":
     "Precision Grouting for Heavy Equipment | Vchemics",
   "pu-injection-active-leak-sealing": "PU Injection Grouting for Active Leak Sealing | Vchemics",
-  "waterproofing-chemicals-guide": "Waterproofing Chemicals Guide: Types & Uses | Vchemics",
+  "waterproofing-chemicals-guide": "Types of Waterproofing Chemicals and Where to Use Them",
   "preventing-cold-joints-tropical-concrete": "How to Prevent Cold Joints in Hot-Weather Concrete",
   "why-concrete-repairs-fail-tropical-climates": "Why Concrete Repairs Fail in Hot, Humid Climates | Vchemics",
 };
@@ -67,7 +67,9 @@ const blogMetaDescriptions: Record<string, string> = {
   "column-jacketing-micro-concrete-standards":
     "Column cracking, or adding floors? Column jacketing explained: 3 methods, 10 micro concrete steps and the mistakes we keep seeing on site.",
   "protective-coatings-for-buildings":
-    "Learn about protective coatings, their types, benefits, applications, and selection for concrete, steel, roofs, and industrial surfaces.",
+    "Epoxy, polyurethane, anti-carbonation or chemical-resistant? The 5 types of protective coatings, where each works, and why most coatings fail early.",
+  "waterproofing-chemicals-guide":
+    "Crystalline, hydrophobic, acrylic or PU injection? The 4 types of waterproofing chemicals, where each one works, and how to apply them so they last.",
 };
 
 export const Route = createFileRoute("/blog_/$slug")({
@@ -270,7 +272,7 @@ function BlogPostDetailPage() {
 
   const markdownComponents = useMemo(
     () => ({
-      h2: ({ children, ...props }: { children?: ReactNode }) => {
+      h2: ({ children, node: _node, ...props }: { children?: ReactNode; node?: unknown }) => {
         const text = extractTextFromChildren(children);
         const id = slugify(text);
         return (
@@ -283,7 +285,7 @@ function BlogPostDetailPage() {
           </h2>
         );
       },
-      h3: ({ children, ...props }: { children?: ReactNode }) => {
+      h3: ({ children, node: _node, ...props }: { children?: ReactNode; node?: unknown }) => {
         const text = extractTextFromChildren(children);
         const id = slugify(text);
         return (
@@ -296,14 +298,14 @@ function BlogPostDetailPage() {
           </h3>
         );
       },
-      table: ({ children, ...props }: { children?: ReactNode }) => (
+      table: ({ children, node: _node, ...props }: { children?: ReactNode; node?: unknown }) => (
         <div className="my-8 overflow-x-auto rounded-2xl border border-border/80 bg-card shadow-xs">
           <table className="w-full text-left text-sm font-sans" {...props}>
             {children}
           </table>
         </div>
       ),
-      thead: ({ children, ...props }: { children?: ReactNode }) => (
+      thead: ({ children, node: _node, ...props }: { children?: ReactNode; node?: unknown }) => (
         <thead
           className="bg-muted/70 border-b border-border/80 font-mono text-xs font-bold uppercase tracking-wider text-foreground"
           {...props}
@@ -311,12 +313,12 @@ function BlogPostDetailPage() {
           {children}
         </thead>
       ),
-      th: ({ children, ...props }: { children?: ReactNode }) => (
+      th: ({ children, node: _node, ...props }: { children?: ReactNode; node?: unknown }) => (
         <th className="px-5 py-3.5 text-foreground font-bold" {...props}>
           {children}
         </th>
       ),
-      td: ({ children, ...props }: { children?: ReactNode }) => (
+      td: ({ children, node: _node, ...props }: { children?: ReactNode; node?: unknown }) => (
         <td
           className="px-5 py-3.5 border-b border-border/40 text-foreground/90 font-medium"
           {...props}
@@ -324,12 +326,17 @@ function BlogPostDetailPage() {
           {children}
         </td>
       ),
-      tr: ({ children, ...props }: { children?: ReactNode }) => (
+      tr: ({ children, node: _node, ...props }: { children?: ReactNode; node?: unknown }) => (
         <tr className="hover:bg-muted/30 transition-colors even:bg-muted/15" {...props}>
           {children}
         </tr>
       ),
-      a: ({ children, className, ...props }: React.AnchorHTMLAttributes<HTMLAnchorElement>) => (
+      a: ({
+        children,
+        className,
+        node: _node,
+        ...props
+      }: React.AnchorHTMLAttributes<HTMLAnchorElement> & { node?: unknown }) => (
         <a
           className={cn(
             "font-semibold text-brand-green underline underline-offset-4 decoration-brand-green transition-colors hover:text-brand-navy hover:decoration-brand-navy",

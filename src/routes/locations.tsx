@@ -21,7 +21,7 @@ import { cn } from "@/lib/utils";
 
 const title = "Branches in Chennai, Erode & Krishnagiri | Across Tamil Nadu";
 const description =
-  "Vchemics branches across Tamil Nadu: Erode head office, Chennai, Coimbatore and Krishnagiri. Same-day and 24-hour direct site delivery.";
+  "Vchemics branches across Tamil Nadu: Erode head office, Chennai, Coimbatore and Krishnagiri. Dispatch within 24 hours to your site.";
 
 export const Route = createFileRoute("/locations")({
   head: () => ({
@@ -66,7 +66,7 @@ function LocationsPage() {
       <PageHero
         eyebrow="Regional Network"
         title="Vchemics Branches & Supply Hubs Across Tamil Nadu"
-        intro="With strategically positioned manufacturing plants, regional distribution warehouses, and local technical specialists in Chennai, Coimbatore, Erode, and Krishnagiri — we ensure rapid direct-to-site supply."
+        intro="Our head office and manufacturing are in Erode, with branches in Chennai and Krishnagiri and technical specialists serving Coimbatore and the rest of Tamil Nadu. Orders are dispatched within 24 hours."
       />
 
       {/* 2. INTERACTIVE LOCATION SWITCHER */}
@@ -75,7 +75,7 @@ function LocationsPage() {
           <Reveal>
             <SectionHeading
               eyebrow="Our Strategic Hubs"
-              title="Statewide Footprint & Same-Day Dispatch"
+              title="Statewide Footprint & 24-Hour Dispatch"
               intro="Select a city hub below to view facility specifications, coverage zones, direct logistics timelines, and dedicated contacts."
             />
           </Reveal>

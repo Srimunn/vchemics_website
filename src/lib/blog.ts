@@ -1726,7 +1726,7 @@ Water is one of the most common causes behind wall stains, peeling paint, damage
 
 Without early intervention, small damp patches can turn into severe structural issues. Waterproofing chemicals help block water movement to maintain dry, safe, and well-protected buildings.
 
-This simple guide breaks down how waterproofing chemicals work, where to apply them, and how to select the right solution from Vchemics India.
+This simple guide breaks down how waterproofing chemicals work, where to apply them, and how to select the right one. If you're ready to buy, our [waterproofing chemicals](/products/waterproofing-chemicals) page lists what we make and stock.
 
 ## What Are Waterproofing Chemicals?
 

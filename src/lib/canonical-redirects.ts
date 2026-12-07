@@ -14,6 +14,8 @@ export const LEGACY_REDIRECTS: Record<string, string> = {
   "/product.html": "/products",
   "/service.html": "/services",
   "/about.html": "/about",
+  // Solutions hub merged into Services (19 Nov 2026): one hop, also for "/solutions/"
+  "/solutions": "/services#capabilities",
   // Old static site (standard page names; safe because each has a matching new page)
   "/index.html": "/",
   "/products.html": "/products",
