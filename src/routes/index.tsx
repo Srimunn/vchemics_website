@@ -778,7 +778,8 @@ function Home() {
 
           {/* Interactive Horizontal Expanding Accordion Panels */}
           <div className="mt-6 flex flex-col lg:flex-row gap-3.5 min-h-[550px] lg:h-[620px] xl:h-[580px] items-stretch">
-            {allSolutions.map((sol, idx) => {
+            {/* The 6 main solutions fit this panel row; newer services are listed in the link row below */}
+            {allSolutions.filter((s) => homeSolutionText[s.id]).map((sol, idx) => {
               const isExpanded = activeSolutionTab === sol.id;
               const copy = homeSolutionText[sol.id] ?? {
                 title: sol.title,

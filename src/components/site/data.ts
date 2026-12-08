@@ -7,6 +7,7 @@ import protectiveCoatingsImg from "@/assets/product-protective-coatings.webp";
 import concreteRepairImg from "@/assets/product-concrete-repair.webp";
 import microConcreteImg from "@/assets/product-microconcrete.webp";
 import terraceWaterproofingImg from "@/assets/solution-terrace-waterproofing.webp";
+import bituminousCoatingImg from "@/assets/solutions/bituminous-coating-waterproofing-service.webp";
 import founderImg from "@/assets/velmurugan-sivanantham.webp";
 import blogColdJointsImg from "@/assets/blog-preventing-cold-joints.webp";
 import puInjectionSiteHeroImg from "@/assets/blog/pu-injection-grouting-hero.webp";
@@ -974,6 +975,67 @@ export const allSolutions: SolutionItem[] = [
       "High-traffic manufacturing plant interiors",
     ],
     workGallery: undefined,
+  },
+  {
+    id: "bituminous-coating",
+    slug: "bituminous-coating",
+    title: "Bituminous Coating",
+    subtitle: "Bitumen-based waterproof coatings for foundations, retaining walls, basements and roofs",
+    image: bituminousCoatingImg,
+    alt: "Worker in a safety helmet and gloves brushing black bituminous waterproofing coating onto a concrete slab",
+    challenge:
+      "Below ground, soil moisture and groundwater press against foundations, retaining walls and basement walls all year. Unprotected concrete and brick soak up that water, which shows up inside as damp walls, salt marks and, over time, rusting steel.",
+    solutionDesc:
+      "We apply bitumen-based coatings over a primed surface to form a continuous waterproof skin on the outer face of foundations, retaining walls and roofs. Cold-applied bituminous coatings suit most below-ground work, and the finished coat is protected before backfilling so it isn't damaged.",
+    keyProducts: [
+      "Bitumen primer for porous concrete and masonry",
+      "Cold-applied bituminous waterproof coating",
+      "Bitumen-based membrane for roofs and podium slabs",
+      "Protection board or screed before backfilling",
+    ],
+    stages: [
+      {
+        name: "Surface Preparation",
+        desc: "Clean off dust, oil and loose material, fill honeycombed patches and round off sharp corners.",
+      },
+      {
+        name: "Bitumen Primer",
+        desc: "A penetrating primer seals the pores so the coating grips the concrete.",
+      },
+      {
+        name: "Two-Coat Bituminous Coating",
+        desc: "Two coats applied crosswise to the thickness given on the product data sheet.",
+      },
+      {
+        name: "Protection & Backfill",
+        desc: "Protection board or screed placed over the cured coating before backfilling or tiling.",
+      },
+    ],
+    applications: [
+      "Foundations and footings",
+      "Retaining walls and outer basement walls",
+      "Outer faces of sumps, tanks and underground structures",
+      "Roofs and podium slabs with a protective cover",
+    ],
+    metrics: "Cold-Applied • Below-Ground Protection",
+    faqs: [
+      {
+        q: "What is bituminous coating used for?",
+        a: "Bituminous coating waterproofs concrete and masonry that sits against soil or water. It is brushed or sprayed onto the outer face of foundations, retaining walls and basement walls before backfilling, where it forms a continuous black skin that stops ground moisture from soaking into the structure.",
+      },
+      {
+        q: "Is bituminous coating good for terrace waterproofing?",
+        a: "Only when it is protected. Plain bitumen softens in strong sun and slowly ages, so on an open terrace it needs a protective screed, tiles or a reflective top coat. For exposed terraces we usually recommend a flexible PU or acrylic coating, and keep bitumen for roofs that get a cover layer.",
+      },
+      {
+        q: "Can bituminous coating be used inside drinking water tanks?",
+        a: "No, not as a rule. Most bituminous coatings are not approved for contact with drinking water, so they belong on the outside face of tanks and sumps. Inside a potable water tank, use a cementitious or crystalline coating whose data sheet clearly states it is safe for drinking water.",
+      },
+      {
+        q: "Is bituminous coating better than crystalline waterproofing?",
+        a: "They do different jobs. Bituminous coating sits on the outer face and blocks water before it reaches the concrete, so it suits new foundations you can reach before backfilling. Crystalline works inside the concrete and can go on from the inside, so it suits an existing basement.",
+      },
+    ],
   },
 ];
 

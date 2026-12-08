@@ -114,6 +114,13 @@ export const solutionAnswers: Record<string, QuickAnswer> = {
     causeQ: "Why do painted surfaces fail?",
     updated: "2026-10-16",
   },
+  "bituminous-coating": {
+    q: "What is bituminous coating waterproofing?",
+    a: "Bituminous coating is a black, bitumen-based waterproof layer brushed or sprayed onto concrete and masonry. It is mainly used on the outer face of foundations, retaining walls and basement walls, where soil moisture and groundwater would otherwise soak in. The surface is cleaned and primed, two coats are applied, and the coating is protected before backfilling.",
+    name: "bituminous coating",
+    causeQ: "Why do foundations and retaining walls get damp?",
+    updated: "2026-12-07",
+  },
 };
 
 /**

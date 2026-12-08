@@ -40,6 +40,11 @@ const solutionRelatedLinks: Record<string, { label: string; to: string }[]> = {
     { label: "7 checks for terrace leakage", to: "/blog/terrace-leakage-monsoon-checks" },
     { label: "Sump leakage repair after rain", to: "/blog/sump-leakage-repair-after-rain" },
   ],
+  "bituminous-coating": [
+    { label: "Waterproofing chemicals", to: "/products/waterproofing-chemicals" },
+    { label: "Basement waterproofing", to: "/solutions/basement-waterproofing" },
+    { label: "Crystalline vs membrane waterproofing", to: "/blog/crystalline-vs-membrane-waterproofing" },
+  ],
   painting: [
     { label: "Protective coatings", to: "/products/protective-coatings" },
     { label: "Types of protective coatings", to: "/blog/protective-coatings-for-buildings" },
@@ -68,9 +73,12 @@ const solutionIcons: Record<string, LucideIcon> = {
   "structural-rehabilitation": Building2,
   "industrial-flooring": Factory,
   painting: Paintbrush,
+  "bituminous-coating": Layers,
 };
 
 const solutionMetaDescriptions: Record<string, string> = {
+  "bituminous-coating":
+    "Bituminous coating for foundations, retaining walls, basements and roofs in Tamil Nadu: primer, two bitumen coats and protection before backfilling.",
   "basement-waterproofing":
     "Basement waterproofing in Tamil Nadu: crystalline chemicals, sealers and coatings that stop leaks and seepage in basements, lift pits and retaining walls.",
   "terrace-waterproofing":
@@ -112,6 +120,7 @@ const solutionH1: Record<string, string> = {
   "concrete-repair": "Concrete Crack Repair & Restoration",
   "structural-rehabilitation": "Column Jacketing & Structural Rehabilitation",
   "industrial-flooring": "Epoxy Flooring & Industrial Floors",
+  "bituminous-coating": "Bituminous Coating Waterproofing Service",
 };
 
 // SEO <title> per solution (keep each under ~60 characters).
@@ -122,6 +131,7 @@ const solutionMetaTitles: Record<string, string> = {
   "structural-rehabilitation": "Column Jacketing & Structural Rehabilitation | Vchemics",
   "industrial-flooring": "Epoxy Flooring & Industrial Floors in Tamil Nadu | Vchemics",
   painting: "Protective & Waterproof Exterior Painting | Vchemics",
+  "bituminous-coating": "Bituminous Coating Service in Tamil Nadu | Vchemics",
 };
 
 export const Route = createFileRoute("/solutions_/$slug")({
@@ -338,6 +348,9 @@ function SolutionDetailPage() {
                         solution.alt ||
                         `${solution.title} - Certified Engineering Application Protocol`
                       }
+                      width={1200}
+                      height={900}
+                      fetchPriority="high"
                       className="h-full w-full object-cover"
                     />
                   ) : (
@@ -602,6 +615,8 @@ function SolutionDetailPage() {
                             <img
                               src={stepItem.image}
                               alt={stepItem.alt}
+                              width={1600}
+                              height={1000}
                               className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                               loading="lazy"
                             />

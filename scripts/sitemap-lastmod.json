@@ -1,6 +1,6 @@
 {
   "/": {
-    "hash": "d3955462b3f45c7a",
+    "hash": "d40961761f5caf7c",
     "lastmod": "2026-12-07"
   },
   "/about": {
@@ -12,8 +12,8 @@
     "lastmod": "2026-12-07"
   },
   "/services": {
-    "hash": "666852b87c39ac8a",
-    "lastmod": "2026-11-19"
+    "hash": "9466de50fea177ef",
+    "lastmod": "2026-12-07"
   },
   "/locations": {
     "hash": "632e20118497ca13",
@@ -94,6 +94,10 @@
   "/solutions/painting": {
     "hash": "ab16fb59c301a658",
     "lastmod": "2026-10-16"
+  },
+  "/solutions/bituminous-coating": {
+    "hash": "7223ebb7bec32179",
+    "lastmod": "2026-12-07"
   },
   "/blog/bathroom-leakage-repair-without-removing-tiles": {
     "hash": "99273eba3903cc5b",

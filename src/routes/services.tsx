@@ -148,6 +148,7 @@ const solutionIcons: Record<string, typeof Droplets> = {
   "structural-rehabilitation": Building2,
   "industrial-flooring": Factory,
   painting: Paintbrush,
+  "bituminous-coating": Layers,
 };
 
 const industriesServed = [
