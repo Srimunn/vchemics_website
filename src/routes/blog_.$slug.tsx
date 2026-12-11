@@ -24,6 +24,7 @@ import { blogDates, formatDate } from "@/components/site/quick-answers";
 import { absUrl } from "@/lib/abs-url";
 
 const blogMetaTitles: Record<string, string> = {
+  "ceiling-leakage-solution": "Ceiling Leakage Solution: Find the Source First | Vchemics",
   "bathroom-leakage-repair-without-removing-tiles": "Bathroom Leakage Repair Without Removing Tiles | Vchemics",
   "rebar-chemicals-for-concrete": "Rebar Chemicals for Concrete: Types & Uses | Vchemics",
   "epoxy-flooring-for-factories": "Epoxy Flooring for Factories: Cost, Types & Why It Peels",
@@ -42,6 +43,8 @@ const blogMetaTitles: Record<string, string> = {
 };
 
 const blogMetaDescriptions: Record<string, string> = {
+  "ceiling-leakage-solution":
+    "Need a ceiling leakage solution? Check when the drip starts, find which of 5 sources it is, and see what fixes it for good before you repaint.",
   "bathroom-leakage-repair-without-removing-tiles":
     "Is bathroom leakage repair without removing tiles possible? Often, yes. See the 5 leak points, a simple home test and when the tiles must come off.",
   "rebar-chemicals-for-concrete":

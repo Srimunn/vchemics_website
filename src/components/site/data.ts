@@ -1268,6 +1268,21 @@ export const blogTopics = [
 
 export const allBlogPosts: BlogPostItem[] = [
   {
+    id: "ceiling-leakage-solution",
+    slug: "ceiling-leakage-solution",
+    title: "Ceiling Leakage Solution: Find Where the Water Comes From First",
+    category: "Waterproofing Guides",
+    date: "December 2026",
+    readTime: "7 min read",
+    author: "Waterproofing Field Engineers",
+    reviewedBy: "Vchemics Technical Team",
+    excerpt:
+      "Brown patch on the ceiling that won't stop growing? Note when it drips, find which of 5 sources it is, and see what fixes it for good before you repaint.",
+    tags: ["Ceiling Leakage", "Terrace Waterproofing", "Bathroom Leakage", "PU Injection Grouting", "Concrete Repair", "Tamil Nadu"],
+    image: "/blog-ceiling-leak-sources.webp",
+    alt: "Diagram of a two-storey building showing five sources of ceiling leaks: terrace cracks, the parapet corner and blocked drain, an outer wall in driving rain, a bathroom above, and an overflowing tank or leaking pipe",
+  },
+  {
     id: "bathroom-leakage-repair-without-removing-tiles",
     slug: "bathroom-leakage-repair-without-removing-tiles",
     title: "Bathroom Leakage Repair Without Removing Tiles: When It Works",

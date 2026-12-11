@@ -56,6 +56,136 @@ export const blogPostMarkdownData: Record<
     relatedProducts: { name: string; link: string }[];
   }
 > = {
+  "ceiling-leakage-solution": {
+    takeaways: [
+      "A lasting ceiling leakage solution stops the water where it enters. Painting or a false ceiling only hides the stain.",
+      "Watch when it drips: only in rain points to the terrace or outer walls, after bathing to the floor above, every day to plumbing.",
+      "Switch off the room's circuit if water is near a fan or light, and keep people away from a sagging, water-filled bulge.",
+      "Let the slab dry fully before repainting, and treat any rusting steel as a concrete repair, not a paint job.",
+    ],
+    relatedProducts: [
+      { name: "Terrace Waterproofing", link: "/solutions/terrace-waterproofing" },
+      { name: "Concrete Repair", link: "/solutions/concrete-repair" },
+      { name: "Exterior Waterproof Painting", link: "/solutions/painting" },
+      { name: "All Services", link: "/services" },
+    ],
+    content: `
+The rain stopped two days ago. But the brown patch on your ceiling hasn't. It's a little wider every morning, the paint has started to bubble, and there's a bucket on the floor that you keep forgetting to empty.
+
+Most people reach for a paint brush at this point. Please don't, not yet.
+
+Here's the short answer. **A lasting ceiling leakage solution starts with finding where the water enters, not with the ceiling itself.** Paint, putty and false ceilings only hide the stain. The water keeps coming until you close the entry point, and that entry point is often a few metres away from the patch you can see.
+
+The good news? One simple question narrows it down fast: when does it drip?
+
+## First, make it safe
+
+Before anything else:
+
+- **Switch off the circuit** for that room at the distribution board (the MCB) if water is anywhere near a fan hook, light point or switch. Leave it off until an electrician has checked it.
+- **Look for a bulge.** If the ceiling paint or plaster is sagging with water behind it, keep people out from under it. A bulge can give way suddenly.
+- **Move furniture and electronics** away and put a bucket under the drip.
+- **Take photos** of the patch, with the date. You'll want them later, for the repair and for any conversation with a neighbour or the association.
+
+## The timing test: when does it drip?
+
+Watch the patch for a few days and note when it gets worse. The timing tells you more than the stain does.
+
+| When it drips or spreads | Most likely source | Who usually fixes it |
+|---|---|---|
+| Only during or after rain | Terrace cracks, the parapet corner, blocked drains, or an outer wall | Waterproofing team |
+| A few hours after someone bathes or washes upstairs | The bathroom or kitchen above | Waterproofing team, sometimes a plumber |
+| Every day, rain or not | Overflowing tank, concealed pipe or AC drain | Plumber first, then repair |
+| Only in the afternoon in summer, as hairline cracks | Heat movement in the slab | Waterproofing team, before the next monsoon |
+
+If it's "only when it rains", look upward. If it follows water use, look at the floor above. If it never stops, think plumbing first.
+
+## The 5 places ceiling leaks usually come from
+
+
+### 1. Terrace cracks and a worn coating
+
+The top-floor ceiling sits right under the roof slab. Sun heats that slab every afternoon and it cools at night, so fine cracks open up over time. If the waterproofing coating is old or the cracks were never filled, rain gets straight in. Our [terrace leakage checklist](/blog/terrace-leakage-monsoon-checks) walks through the checks to do on the roof itself.
+
+### 2. The parapet corner and blocked drains
+
+Water that can't drain quickly sits on the slab and looks for a way down. A choked rainwater outlet, or the joint where the parapet wall meets the floor, is often where it finds one. Patches near an outside wall often point here.
+
+### 3. Outer walls in driving rain
+
+Heavy rain blowing sideways soaks into cracked plaster, gaps around window frames and the top of sunshades. The water then shows up where the wall meets the ceiling inside, which makes it look like a roof leak.
+
+### 4. A bathroom or kitchen above
+
+On a lower floor, the slab above you is someone's bathroom floor. Cracked grout, a badly sealed floor trap or an unsealed pipe gap lets water through every time it's used. We've written a full guide on [bathroom leakage repair without removing tiles](/blog/bathroom-leakage-repair-without-removing-tiles) for this case.
+
+### 5. Tanks, pipes and AC drains
+
+An overhead tank that overflows, a float valve that sticks, a concealed pipe joint or an air-conditioner outlet that drains onto the slab can all wet a ceiling every day. These aren't waterproofing problems. Fix the plumbing first, or any repair below will fail.
+
+## What actually fixes each source
+
+- **Terrace cracks and coating:** the cracks are opened and repaired, then a flexible waterproofing coat goes on and up the parapet walls. That's done properly in dry weather, so during the rain the job is usually a temporary seal. See our [terrace waterproofing service](/solutions/terrace-waterproofing).
+- **Drains and the parapet corner:** clear the outlets, correct low spots where water stands, and round off the corner joint before coating it.
+- **Outer walls:** fill the cracks, seal around the windows, and apply a waterproof exterior coating. Our [protective and exterior painting service](/solutions/painting) covers this.
+- **A crack that's still dripping:** where water is coming through the slab right now, [PU injection grouting](/blog/pu-injection-active-leak-sealing) can seal the path from below without waiting for dry weather.
+- **Bathroom above:** re-grouting, sealing the trap or pipe gaps, or redoing the waterproofing, depending on the leak point.
+- **Plumbing:** a plumber repairs the tank, valve, pipe or AC drain.
+
+## Repairing the ceiling itself
+
+Only once the source is fixed:
+
+1. **Let the slab dry.** A soaked concrete ceiling can take weeks to dry out, longer in humid weather. Painting it wet traps the moisture and the paint peels again.
+2. **Scrape off loose paint, putty and hollow plaster.** White powdery salt marks should be brushed off too.
+3. **Check for rust.** If concrete has cracked and fallen away and you can see orange, rusting steel, that's more than a cosmetic job. The steel needs cleaning, priming and rebuilding with repair mortar. Our [concrete repair service](/solutions/concrete-repair) handles this, and our guide to [rebar chemicals for concrete](/blog/rebar-chemicals-for-concrete) explains the products.
+4. **Then repaint,** starting with a primer suited to the surface.
+
+## Mistakes that keep ceilings leaking
+
+- Repainting or adding putty while the slab is still wet.
+- Fitting a false ceiling to hide the patch. The water carries on above it.
+- Coating the terrace while the drain outlets stay blocked.
+- Blaming the roof when the patch only grows after someone bathes upstairs.
+- Waiting for the next monsoon. Small cracks get bigger, and wet steel rusts.
+
+## How our team handles a ceiling leak
+
+When you call us, we start by asking the same timing question: when does it get worse? Then our team checks the ceiling and whatever sits above it (the terrace, the drains, the bathroom, the tank and pipes) and tells you plainly where the water is entering and what the repair involves.
+
+We're Vchemics India Solutions, based in Erode. Our own team carries out terrace waterproofing, bathroom leakage repair, concrete repair and exterior waterproof coatings across Tamil Nadu. You can see the full list on our [services page](/services).
+
+## Tell us what you're seeing
+
+Photograph the ceiling patch, then the area directly above it: the terrace, or the bathroom floor upstairs. Add a line on when the patch grows, after rain, after bathing or every day. Send it all on WhatsApp (**+91 99423 54602**), or fill in the [contact form](/contact) with your town, and our team will come back with the likely source and the right fix.
+
+## Frequently asked questions
+
+### What is the best solution for ceiling leakage?
+
+The best solution is to stop the water where it enters, not to treat the ceiling. That might mean repairing terrace cracks and recoating, clearing drains, sealing an outer wall, fixing the bathroom above or repairing a pipe. Repaint the ceiling only after it has fully dried.
+
+### Why is my ceiling leaking when it isn't raining?
+
+If the patch grows on dry days, the water isn't coming from rain. The usual causes are a bathroom or kitchen above, an overflowing overhead tank, a concealed pipe joint or an AC drain. Note when it gets worse, then check the plumbing before any waterproofing.
+
+### Can ceiling leakage be fixed from inside the room?
+
+Mostly no. The ceiling is where water comes out, not where it enters, so the lasting fix happens on the terrace, the outer wall or the floor above. The one exception is an active drip through a slab crack, which PU injection can often seal from below.
+
+### When should I repaint a ceiling after a leak?
+
+Only after the source is fixed and the slab has dried right through, which can take weeks in humid weather. Scrape off loose paint, putty and salt marks first, then use a suitable primer. Paint applied over damp concrete traps the moisture and usually peels again.
+
+### Is ceiling leakage dangerous?
+
+It can be. Water near fans, lights or switches is an electrical risk, so switch that circuit off. A sagging bulge of wet plaster can fall. Over time, water reaching the steel bars causes rust and cracking, so treat a long-running leak as a structural concern.
+
+### How long does a leaking concrete ceiling take to dry?
+
+After the leak is stopped, a soaked concrete slab often needs several weeks to dry, and longer in humid or rainy weather. Good ventilation helps, but don't rush it. Painting, putty or a false ceiling too early traps the moisture and brings the damp patch back.
+`,
+  },
   "bathroom-leakage-repair-without-removing-tiles": {
     takeaways: [
       "Bathroom leakage repair without removing tiles works when water gets in at the grout, the floor trap, a pipe gap or the wall corner.",
@@ -160,7 +290,7 @@ Whoever you call, a proper inspection should include:
 
 That's exactly how our team works. We're Vchemics India Solutions, based in Erode, and alongside supplying waterproofing products we carry out bathroom leakage repairs, terrace and sump waterproofing and other [waterproofing and repair services](/services) across Tamil Nadu. Because we work with the products every day, we'll tell you plainly whether your bathroom needs re-grouting or a full redo.
 
-If the patch is below a terrace rather than a bathroom, our [terrace leakage checklist](/blog/terrace-leakage-monsoon-checks) will help you tell the two apart.
+If the patch is below a terrace rather than a bathroom, our [terrace leakage checklist](/blog/terrace-leakage-monsoon-checks) will help you tell the two apart. For any other damp ceiling, start with our [ceiling leakage solution guide](/blog/ceiling-leakage-solution).
 
 ## Mistakes that bring the leak back
 
@@ -808,7 +938,7 @@ Maybe it's just me, but a surprising number of "terrace leaks" turn out to be so
 - An AC drain pipe dripping onto the slab
 - Rain driving into the outer wall from the side, especially on the west face
 
-A simple test: if the patch grows even on dry days, it's probably not the rain.
+A simple test: if the patch grows even on dry days, it's probably not the rain. Our [ceiling leakage guide](/blog/ceiling-leakage-solution) shows how to use that timing to find the source.
 
 ## What actually causes the leak, in plain words
 
