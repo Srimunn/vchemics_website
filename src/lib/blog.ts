@@ -102,6 +102,8 @@ If it's "only when it rains", look upward. If it follows water use, look at the 
 
 ## The 5 places ceiling leaks usually come from
 
+![Diagram of a two-storey building showing five sources of ceiling leaks: terrace cracks, the parapet corner and blocked drain, an outer wall in driving rain, a bathroom above, and an overflowing tank or leaking pipe](/blog-ceiling-leak-sources.webp)
+
 
 ### 1. Terrace cracks and a worn coating
 

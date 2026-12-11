@@ -37,6 +37,7 @@ import step4SelfLevelingImg from "@/assets/solutions/industrial-flooring/step-4-
 import step5TopcoatCureImg from "@/assets/solutions/industrial-flooring/step-5-topcoat-cure.webp";
 import step1ShoringImg from "@/assets/solutions/structural-rehabilitation/step-1-shoring.webp";
 import step2DowelingImg from "@/assets/solutions/structural-rehabilitation/step-2-doweling.webp";
+import ceilingLeakHeroImg from "@/assets/blog/ceiling-leakage-technician-inspecting-water-stain.webp";
 import step3RebarCageImg from "@/assets/solutions/structural-rehabilitation/step-3-rebar-cage.webp";
 import step4FormworkImg from "@/assets/solutions/structural-rehabilitation/step-4-formwork.webp";
 import step5FinishedColumnImg from "@/assets/solutions/structural-rehabilitation/step-5-finished-column.webp";
@@ -1279,8 +1280,8 @@ export const allBlogPosts: BlogPostItem[] = [
     excerpt:
       "Brown patch on the ceiling that won't stop growing? Note when it drips, find which of 5 sources it is, and see what fixes it for good before you repaint.",
     tags: ["Ceiling Leakage", "Terrace Waterproofing", "Bathroom Leakage", "PU Injection Grouting", "Concrete Repair", "Tamil Nadu"],
-    image: "/blog-ceiling-leak-sources.webp",
-    alt: "Diagram of a two-storey building showing five sources of ceiling leaks: terrace cracks, the parapet corner and blocked drain, an outer wall in driving rain, a bathroom above, and an overflowing tank or leaking pipe",
+    image: ceilingLeakHeroImg,
+    alt: "Waterproofing technician on a ladder inspecting a brown water stain and peeling paint on a concrete ceiling with a torch after monsoon rain",
   },
   {
     id: "bathroom-leakage-repair-without-removing-tiles",
