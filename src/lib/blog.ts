@@ -56,6 +56,138 @@ export const blogPostMarkdownData: Record<
     relatedProducts: { name: string; link: string }[];
   }
 > = {
+  "epoxy-floor-paint-vs-epoxy-flooring": {
+    takeaways: [
+      "Epoxy floor paint is a thin coat of about 0.1 to 0.4 mm; epoxy flooring is a layered system of about 1.5 mm and up.",
+      "Paint suits stores, walkways and light trolleys. Forklifts, production lines and uneven floors need full epoxy flooring.",
+      "Ask every quote for the total thickness, the layers and the product data sheet, so a paint job isn't sold as flooring.",
+      "Both need a ground, clean, dry slab. Paint rolled over dust or oil peels within months.",
+    ],
+    relatedProducts: [
+      { name: "Industrial Flooring Service", link: "/solutions/industrial-flooring" },
+      { name: "Concrete Repair Service", link: "/solutions/concrete-repair" },
+      { name: "All Services", link: "/services" },
+    ],
+    content: `
+Two quotes arrive for the same factory floor. One says "epoxy floor paint, two coats". The other says "self-levelling epoxy flooring, 2 mm". The second one costs several times more. Both say epoxy, so are you just paying extra for a fancy name?
+
+No. They're two different jobs.
+
+Here's the short answer. **Epoxy floor paint is a thin coat, usually a fraction of a millimetre, rolled onto the concrete. Epoxy flooring is a thicker, layered system, usually 1.5 mm and up, that's built to take real traffic.** Paint is fine for light use and keeping dust down. For forklifts, trolleys and busy production floors, you need proper epoxy flooring.
+
+Let's make the choice simple.
+
+## Epoxy floor paint vs epoxy flooring at a glance
+
+| | Epoxy floor paint (coating) | Epoxy flooring (self-levelling or screed) |
+|---|---|---|
+| Thickness | About 0.1 to 0.4 mm | About 1.5 to 3 mm self-levelling, 4 to 9 mm screed |
+| How it's applied | Rolled or brushed, in 1 to 3 coats | Primer, then a poured or trowelled body coat, then a top coat |
+| Best for | Stores, light-traffic rooms, walkways, dust-proofing old floors | Production halls, forklift aisles, packing lines, trolley traffic |
+| Covers small dips and cracks? | No, it follows every bump | Self-levelling smooths small dips; screed rebuilds worn floors |
+| Life under heavy traffic | Wears through sooner in busy aisles | Lasts much longer when the slab is prepared well |
+| Cost | Lower | Higher |
+
+These are typical ranges. Check the exact figure on each product's data sheet.
+
+## What "epoxy floor paint" really means
+
+A floor paint is a thin coloured film. Some are two-part epoxy coatings, some are single-pack paints labelled "epoxy". Either way, it's a skin, not a layer. It looks great on handover day: glossy, clean and dust-free.
+
+Think of it like a coat of paint on a wall versus fresh plaster. The paint changes the surface. It doesn't add any strength of its own.
+
+## What makes it "epoxy flooring"
+
+A full epoxy floor is built up in layers:
+
+- **Primer** that soaks into the concrete and grips it.
+- **Body coat**, the thick part that takes the wear. Self-levelling epoxy is poured and spread; epoxy mortar is trowelled for heavy-duty areas.
+- **Top coat** for colour, gloss, grip or chemical resistance.
+
+That body coat is what you're paying for. It's what keeps the floor intact under forklift wheels long after a thin paint would have worn through.
+
+## When epoxy floor paint is enough
+
+Paint is a sensible, budget-friendly choice for:
+
+- **Stores and godowns** with foot traffic and light hand trolleys.
+- **Walkways, staircases and small rooms** where nothing heavy rolls.
+- **Old floors that are dusting**, where you mainly want a clean, sealed surface.
+- **Temporary or short-term spaces**, where a long life isn't the point.
+
+## When you need full epoxy flooring
+
+Go for a proper epoxy flooring system when you have:
+
+- **Forklifts, pallet jacks or loaded trolleys** running every day.
+- **Production and packing lines** that can't stop for frequent repainting.
+- **Uneven or worn floors**, where a thin coat would show every dip.
+- **Spills of oils or chemicals**, which need a thicker, specified system.
+- **Hygiene needs**, such as pharma or electronics areas, where a seamless, smooth floor matters.
+
+Our earlier guide to [epoxy flooring for factories](/blog/epoxy-flooring-for-factories) explains the different systems and what changes their cost.
+
+## How to tell what you're actually getting
+
+This is where many factory owners lose money. A "flooring" quote that's really a paint job will look the same on day one and fail in the first year. Before you sign:
+
+1. **Ask for the total thickness**, in mm or microns, written on the quote.
+2. **Ask how many layers** and what each one is: primer, body coat, top coat.
+3. **Ask how it's applied.** Roller only means a coating. Poured and spread means self-levelling.
+4. **Ask for the product name and data sheet**, and check the thickness and coverage match the quote.
+5. **Ask how the slab will be prepared.** Grinding or blasting is a must for both. Paint rolled over a dusty, oily floor peels quickly.
+
+If a quote can't answer these clearly, it's probably a paint job, whatever it's called.
+
+## Why epoxy paint peels early
+
+Most early failures aren't the paint's fault:
+
+- **No surface preparation**, so the coat sits on dust and weak cement skin.
+- **A damp slab**, which pushes the film off from below.
+- **Too thin for the traffic**, so forklift aisles wear through first.
+- **No repair of cracks and joints** before painting.
+- **Opening the floor before the coating has cured.**
+
+## How our team chooses the right system
+
+We're Vchemics India Solutions, based in Erode. Our own team surveys, prepares and lays epoxy floors for factories, warehouses and stores across Tamil Nadu.
+
+On a site visit we look at three things: what moves on the floor, the condition of the concrete, and what gets spilled. Then we tell you plainly whether a coating is enough or you need a full epoxy floor, and in which areas. Many plants end up with both: flooring where the traffic is, and a coating in the stores. You can see how we work on our [industrial flooring service](/solutions/industrial-flooring) page.
+
+If the slab is cracked or broken, our [concrete repair service](/solutions/concrete-repair) fixes it before any coating goes on. For everything else we do, visit our [services page](/services).
+
+## Get the right floor quoted
+
+Send us photos of the floor and tell us what runs on it: people, trolleys or forklifts. WhatsApp them to **+91 99423 54602**, or reach us through the [contact form](/contact) with your town. Our team will recommend paint or a full epoxy floor, area by area.
+
+## Frequently asked questions
+
+### What is epoxy floor paint?
+
+Epoxy floor paint is a thin coloured coating, usually about 0.1 to 0.4 mm, rolled or brushed onto concrete in one to three coats. It seals dust and gives a clean, glossy finish, but it adds little strength, so it suits light traffic rather than forklifts or heavy trolleys.
+
+### Is epoxy paint the same as epoxy flooring?
+
+No. Epoxy paint is a thin surface coat. Epoxy flooring is a layered system with a primer, a thick body coat and a top coat, usually 1.5 mm or more. Both look similar on day one, but full flooring lasts far longer where people, trolleys and forklifts move every day.
+
+### How long does epoxy floor paint last?
+
+It depends on traffic, preparation and the product. In stores and walkways, a well-applied coat can last several years. In busy forklift aisles it wears through much sooner. Good grinding before painting, a dry slab and the right number of coats make the biggest difference to its life.
+
+### Can epoxy floor paint take forklift traffic?
+
+Not for long. A thin paint wears through quickly under forklift wheels, especially at turning points and loading bays. Where forklifts or pallet jacks run daily, a self-levelling epoxy floor of about 2 to 3 mm, or an epoxy screed for heavy impact, is the better and cheaper long-term choice.
+
+### How many coats of epoxy floor paint are needed?
+
+Usually two, sometimes three, after a primer, but the count matters less than the total thickness the data sheet asks for. Ask your applicator to write the thickness in microns or mm on the quote. Thin coats applied quickly can look fine but wear out early.
+
+### Can epoxy paint be applied on an old concrete floor?
+
+Yes, if the old floor is sound and properly prepared. Loose dust, oil, old paint and the weak top skin must be ground off, cracks repaired and the slab checked for damp. Paint rolled straight onto an old, dusty or oily floor usually peels within months.
+`,
+  },
   "ceiling-leakage-solution": {
     takeaways: [
       "A lasting ceiling leakage solution stops the water where it enters. Painting or a false ceiling only hides the stain.",
@@ -531,7 +663,7 @@ Two quotes for "epoxy flooring" can be miles apart, and usually for good reasons
 - **Chemicals.** A floor that must resist specific acids or solvents may need a special resin, and that costs more.
 - **Finishing extras.** Anti-skid grit, a UV-stable top coat, line marking and coving at the wall base all add up.
 
-One more thing. A quote far below the others usually means a thinner film, less preparation, or both. Ask every bidder to write the total thickness in mm or microns on the quote. It's the easiest way to compare like with like.
+One more thing. A quote far below the others usually means a thinner film, less preparation, or both. Ask every bidder to write the total thickness in mm or microns on the quote. It's the easiest way to compare like with like. Our guide to [epoxy floor paint vs epoxy flooring](/blog/epoxy-floor-paint-vs-epoxy-flooring) shows how to spot a paint job sold as flooring.
 
 ## Epoxy, PU or floor hardener: which suits which zone
 

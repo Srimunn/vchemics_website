@@ -37,6 +37,7 @@ import step4SelfLevelingImg from "@/assets/solutions/industrial-flooring/step-4-
 import step5TopcoatCureImg from "@/assets/solutions/industrial-flooring/step-5-topcoat-cure.webp";
 import step1ShoringImg from "@/assets/solutions/structural-rehabilitation/step-1-shoring.webp";
 import step2DowelingImg from "@/assets/solutions/structural-rehabilitation/step-2-doweling.webp";
+import epoxyPaintVsFlooringImg from "@/assets/blog/epoxy-floor-paint-vs-epoxy-flooring-thickness.webp";
 import ceilingLeakHeroImg from "@/assets/blog/ceiling-leakage-technician-inspecting-water-stain.webp";
 import step3RebarCageImg from "@/assets/solutions/structural-rehabilitation/step-3-rebar-cage.webp";
 import step4FormworkImg from "@/assets/solutions/structural-rehabilitation/step-4-formwork.webp";
@@ -1268,6 +1269,21 @@ export const blogTopics = [
 ] as const;
 
 export const allBlogPosts: BlogPostItem[] = [
+  {
+    id: "epoxy-floor-paint-vs-epoxy-flooring",
+    slug: "epoxy-floor-paint-vs-epoxy-flooring",
+    title: "Epoxy Floor Paint vs Epoxy Flooring: Which Does Your Factory Need?",
+    category: "Site Troubleshooting",
+    date: "December 2026",
+    readTime: "6 min read",
+    author: "Industrial Flooring & Grouting Team",
+    reviewedBy: "Vchemics Technical Team",
+    excerpt:
+      "Two quotes, both called epoxy, at very different prices? See the real difference between epoxy floor paint and full epoxy flooring, and which one your floor needs.",
+    tags: ["Epoxy Floor Paint", "Epoxy Flooring", "Industrial Flooring", "Factory Flooring", "Warehouse Flooring", "Tamil Nadu"],
+    image: epoxyPaintVsFlooringImg,
+    alt: "Side-view chart comparing epoxy floor paint (0.1 to 0.4 mm), self-levelling epoxy (1.5 to 3 mm) and epoxy screed (4 to 9 mm) on a concrete slab",
+  },
   {
     id: "ceiling-leakage-solution",
     slug: "ceiling-leakage-solution",

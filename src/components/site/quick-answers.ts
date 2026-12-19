@@ -128,6 +128,7 @@ export const solutionAnswers: Record<string, QuickAnswer> = {
  * `updated` is the last time the article body was changed.
  */
 export const blogDates: Record<string, { published: string; updated: string }> = {
+  "epoxy-floor-paint-vs-epoxy-flooring": { published: "2026-12-14", updated: "2026-12-14" },
   "ceiling-leakage-solution": { published: "2026-12-07", updated: "2026-12-07" },
   "bathroom-leakage-repair-without-removing-tiles": { published: "2026-11-23", updated: "2026-11-23" },
   "rebar-chemicals-for-concrete": { published: "2026-11-16", updated: "2026-11-16" },

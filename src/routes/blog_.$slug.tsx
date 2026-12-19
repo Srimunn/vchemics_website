@@ -24,6 +24,7 @@ import { blogDates, formatDate } from "@/components/site/quick-answers";
 import { absUrl } from "@/lib/abs-url";
 
 const blogMetaTitles: Record<string, string> = {
+  "epoxy-floor-paint-vs-epoxy-flooring": "Epoxy Floor Paint vs Epoxy Flooring | Vchemics",
   "ceiling-leakage-solution": "Ceiling Leakage Solution: Find the Source First | Vchemics",
   "bathroom-leakage-repair-without-removing-tiles": "Bathroom Leakage Repair Without Removing Tiles | Vchemics",
   "rebar-chemicals-for-concrete": "Rebar Chemicals for Concrete: Types & Uses | Vchemics",
@@ -43,6 +44,8 @@ const blogMetaTitles: Record<string, string> = {
 };
 
 const blogMetaDescriptions: Record<string, string> = {
+  "epoxy-floor-paint-vs-epoxy-flooring":
+    "Epoxy floor paint or full epoxy flooring? See the real difference in thickness and life, where paint is enough, and how to check what a quote offers.",
   "ceiling-leakage-solution":
     "Need a ceiling leakage solution? Check when the drip starts, find which of 5 sources it is, and see what fixes it for good before you repaint.",
   "bathroom-leakage-repair-without-removing-tiles":
