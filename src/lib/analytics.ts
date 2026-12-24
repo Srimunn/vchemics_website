@@ -1,9 +1,11 @@
 /**
  * Google Analytics 4 (GA4) Integration
- * Measurement ID: G-VNVRYQ1GR4
+ * Measurement IDs: G-VNVRYQ1GR4 (original) and G-B17BDPC6N7 (Intouch Global Tech account)
  */
 
 export const GA_MEASUREMENT_ID = "G-VNVRYQ1GR4";
+/** Second property. GA4 enhanced measurement counts its route changes, so trackPageView skips it. */
+export const GA_MEASUREMENT_ID_INTOUCH = "G-B17BDPC6N7";
 
 declare global {
   interface Window {
@@ -23,6 +25,12 @@ export function trackEvent(eventName: string, params: Record<string, unknown> = 
       window.gtag("event", eventName, {
         send_to: GA_MEASUREMENT_ID,
         ...params,
+      });
+      // Visitor names must not be sent to Google Analytics, so the second property leaves them out.
+      const { client_name: _name, company: _company, ...safeParams } = params;
+      window.gtag("event", eventName, {
+        send_to: GA_MEASUREMENT_ID_INTOUCH,
+        ...safeParams,
       });
     } else if (Array.isArray(window.dataLayer)) {
       window.dataLayer.push({

@@ -12,7 +12,12 @@ import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from "rea
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
-import { GA_MEASUREMENT_ID, trackPageView, initGlobalAnalyticsListeners } from "@/lib/analytics";
+import {
+  GA_MEASUREMENT_ID,
+  GA_MEASUREMENT_ID_INTOUCH,
+  trackPageView,
+  initGlobalAnalyticsListeners,
+} from "@/lib/analytics";
 import { Navbar } from "@/components/site/Navbar";
 import { BrandStrip } from "@/components/site/BrandStrip";
 import { Footer } from "@/components/site/Footer";
@@ -343,6 +348,7 @@ function RootShell({ children }: { children: ReactNode }) {
               gtag('config', '${GA_MEASUREMENT_ID}', {
                 page_path: window.location.pathname,
               });
+              gtag('config', '${GA_MEASUREMENT_ID_INTOUCH}');
               (function () {
                 var loaded = false;
                 var events = ['pointerdown', 'keydown', 'scroll', 'touchstart'];
